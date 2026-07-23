@@ -1,0 +1,68 @@
+.logo {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #60a5fa;
+  cursor: pointer;
+  text-shadow: 0 0 12px rgba(96, 165, 250, 0.35);
+  transition: all 0.3s ease;
+}
+.initials {
+  color: #60a5fa;
+}
+
+.bracket {
+  color: #e5e7eb;
+}
+.logo:hover {
+  color: #93c5fd;
+  text-shadow:
+    0 0 10px rgba(96, 165, 250, 0.5),
+    0 0 20px rgba(96, 165, 250, 0.4);
+}
+
+.footer-text {
+  text-align: center;
+  font-size: 1rem;
+  color: #9ca3af;
+  font-weight: 500;
+  letter-spacing: 1px;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.footer-name {
+  font-size: 2rem;
+  margin-top: 0.35rem;
+  font-weight: 600;
+  color: #60a5fa;
+  letter-spacing: 0.5px;
+  font-family: "Space Grotesk", sans-serif;
+  text-shadow: 0 0 12px rgba(96, 165, 250, 0.35);
+}
+
+.tagline {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #d1d5db;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0.35rem auto;
+}
+
+.copyright {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: rgba(229, 231, 235, 0.6);
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.connect {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
