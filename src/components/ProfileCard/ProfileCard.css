@@ -13,7 +13,7 @@ body {
   width: min(1290px, 90%);
   min-height: 400px;
   padding: 1rem;
-  margin: 7rem auto;
+  margin: 2.5rem auto;
 
   background: rgba(31, 41, 55, 0.45);
   backdrop-filter: blur(14px);
