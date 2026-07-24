@@ -11,6 +11,7 @@ import {
 } from "react-icons/fa";
 import { SiJavascript } from "react-icons/si";
 import profilePhoto from "../../assets/profile_photo.png";
+import resume from "../../assets/Falguni_Ghotekar_Resume.pdf";
 import "./ProfileCard.css";
 
 function ProfileCard() {
@@ -42,7 +43,7 @@ function ProfileCard() {
               </button>
             </a>
 
-            <a href="../../assets/Falguni_Ghotekar_Resume.pdf" download>
+            <a href={resume} download>
               <button className="secondary-btn">
                 <FaDownload />
                 <span>Download Resume</span>
@@ -90,14 +91,13 @@ function ProfileCard() {
         <div className="hero-visual">
           <div className="profile-img">
             <img src={profilePhoto} alt="Falguni Ghotekar" />
-
-            <FaReact className="icon react" />
-            <FaHtml5 className="icon html" />
-            <FaCss3Alt className="icon css" />
-            <SiJavascript className="icon js" />
-            <FaGitAlt className="icon git" />
-            <FaGithub className="icon github" />
           </div>
+          <FaReact className="icon react" />
+          <FaHtml5 className="icon html" />
+          <FaCss3Alt className="icon css" />
+          <SiJavascript className="icon js" />
+          <FaGitAlt className="icon git" />
+          <FaGithub className="icon github" />
         </div>
       </section>
     </>
