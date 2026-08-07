@@ -70,7 +70,11 @@ function ProfileCard() {
               </span>
             </a>
 
-            <a href="#" target="_blank" rel="noopener noreferrer">
+            <a
+              href="https://www.linkedin.com/in/falguni-ghotekar-829734262/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <span>
                 <FaLinkedin />
               </span>

@@ -1,0 +1,160 @@
+.contact {
+  padding: 7rem 5rem;
+}
+
+.contact-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-tag {
+  color: #60a5fa;
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.contact h2 {
+  margin-top: 1rem;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #f3f4f6;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.contact h2 span {
+  color: #60a5fa;
+}
+
+.contact-description {
+  max-width: 700px;
+  margin: 1.5rem auto 4rem;
+  color: #9ca3af;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+
+  padding: 1.5rem;
+
+  background: rgba(17, 24, 39, 0.6);
+
+  border: 1px solid rgba(96, 165, 250, 0.15);
+
+  border-radius: 18px;
+
+  backdrop-filter: blur(12px);
+
+  transition: 0.35s ease;
+
+  text-decoration: none;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(96, 165, 250, 0.45);
+
+  box-shadow: 0 15px 40px rgba(37, 99, 235, 0.15);
+}
+
+.contact-icon {
+  width: 60px;
+  height: 60px;
+
+  border-radius: 16px;
+
+  background: rgba(96, 165, 250, 0.12);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #60a5fa;
+
+  font-size: 1.4rem;
+
+  transition: 0.35s;
+}
+
+.contact-card:hover .contact-icon {
+  transform: rotate(-8deg) scale(1.1);
+
+  background: #2563eb;
+
+  color: white;
+}
+
+.contact-content {
+  flex: 1;
+}
+
+.contact-content h3 {
+  color: #f3f4f6;
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.contact-content p {
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+.arrow {
+  color: #60a5fa;
+  transition: 0.35s;
+}
+
+.contact-card:hover .arrow {
+  transform: translateX(8px);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .contact {
+    padding: 6rem 2rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .contact {
+    padding: 5rem 1rem;
+  }
+
+  .contact h2 {
+    font-size: 2.2rem;
+  }
+
+  .contact-description {
+    font-size: 0.95rem;
+  }
+
+  .contact-card {
+    padding: 1.2rem;
+  }
+
+  .contact-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 1.2rem;
+  }
+}

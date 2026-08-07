@@ -1,13 +1,40 @@
-.logo {
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 1.6rem;
-  font-weight: 600;
-  letter-spacing: 1px;
-  color: #60a5fa;
-  cursor: pointer;
-  text-shadow: 0 0 12px rgba(96, 165, 250, 0.35);
-  transition: all 0.3s ease;
+.footer {
+  width: 100%;
+  padding: 4rem 1.5rem 2rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
 }
+
+.footer-content {
+  max-width: 650px;
+  width: 100%;
+}
+
+.logo {
+  margin-bottom: 1rem;
+
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+
+  color: #60a5fa;
+
+  text-shadow: 0 0 12px rgba(96, 165, 250, 0.35);
+
+  transition: 0.3s;
+}
+
+.logo:hover {
+  text-shadow:
+    0 0 10px rgba(96, 165, 250, 0.5),
+    0 0 20px rgba(96, 165, 250, 0.4);
+}
+
 .initials {
   color: #60a5fa;
 }
@@ -15,54 +42,59 @@
 .bracket {
   color: #e5e7eb;
 }
-.logo:hover {
-  color: #93c5fd;
-  text-shadow:
-    0 0 10px rgba(96, 165, 250, 0.5),
-    0 0 20px rgba(96, 165, 250, 0.4);
-}
 
 .footer-text {
-  text-align: center;
-  font-size: 1rem;
   color: #9ca3af;
+  font-size: 1rem;
   font-weight: 500;
   letter-spacing: 1px;
-  font-family: "Space Grotesk", sans-serif;
+  margin-bottom: 0.5rem;
 }
 
 .footer-name {
-  font-size: 2rem;
-  margin-top: 0.35rem;
-  font-weight: 600;
+  font-size: 2.1rem;
   color: #60a5fa;
-  letter-spacing: 0.5px;
-  font-family: "Space Grotesk", sans-serif;
-  text-shadow: 0 0 12px rgba(96, 165, 250, 0.35);
+  margin-bottom: 1rem;
 }
 
 .tagline {
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 0.95rem;
-  font-weight: 400;
   color: #d1d5db;
-  line-height: 1.7;
-  max-width: 600px;
-  margin: 0.35rem auto;
-}
-
-.copyright {
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 0.85rem;
-  font-weight: 400;
-  color: rgba(229, 231, 235, 0.6);
-  letter-spacing: 0.5px;
-  text-align: center;
-  margin-top: 1.5rem;
+  line-height: 1.8;
+  margin: 0 auto 2rem;
 }
 
 .connect {
   display: flex;
-  align-items: center;
   justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.connect a {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  color: white;
+
+  font-size: 1.35rem;
+
+  transition: 0.3s;
+}
+
+.connect a:hover {
+  background: #2563eb;
+  transform: translateY(-5px);
+}
+
+.copyright {
+  color: #9ca3af;
+  font-size: 0.9rem;
 }

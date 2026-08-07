@@ -1,0 +1,183 @@
+.about {
+  padding: 7rem 0;
+}
+
+.about-container {
+  width: min(1300px, 90%);
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+/* LEFT */
+
+.section-tag {
+  color: #60a5fa;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.about-left h2 {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  margin: 1rem 0;
+
+  color: #f3f4f6;
+}
+
+.about-left h2 span {
+  color: #60a5fa;
+}
+
+.divider {
+  width: 120px;
+  height: 4px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border-radius: 50px;
+
+  overflow: hidden;
+
+  margin-bottom: 2rem;
+}
+
+.divider span {
+  display: block;
+
+  width: 45%;
+
+  height: 100%;
+
+  background: #3b82f6;
+
+  box-shadow:
+    0 0 12px #3b82f6,
+    0 0 24px #3b82f6;
+}
+
+.about-left p {
+  color: #9ca3af;
+  line-height: 1.9;
+  margin-bottom: 1.3rem;
+  font-size: 1rem;
+}
+
+/* RIGHT */
+
+.about-right {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 1.5rem;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.about-card {
+  background: rgba(31, 41, 55, 0.45);
+
+  backdrop-filter: blur(15px);
+
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 18px;
+
+  padding: 2rem;
+
+  transition: 0.35s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(96, 165, 250, 0.5);
+
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.18);
+}
+
+.about-card .icon {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 14px;
+
+  background: rgba(96, 165, 250, 0.08);
+  color: #60a5fa;
+
+  font-size: 1.6rem;
+
+  box-shadow: 0 0 20px rgba(96, 165, 250, 0.12);
+}
+
+.about-card h3 {
+  margin: 0;
+  padding: 0;
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #f3f4f6;
+}
+
+.about-card p {
+  margin: 0;
+  color: #9ca3af;
+  line-height: 1.7;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .about-container {
+    grid-template-columns: 1fr;
+
+    gap: 3rem;
+  }
+
+  .about-left {
+    text-align: center;
+  }
+
+  .divider {
+    margin-inline: auto;
+  }
+
+  .about-right {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .about {
+    padding: 5rem 0;
+  }
+
+  .about-left h2 {
+    font-size: 2rem;
+  }
+
+  .about-right {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card {
+    padding: 1.5rem;
+  }
+}

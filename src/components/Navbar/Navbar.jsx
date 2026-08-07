@@ -1,112 +1,103 @@
 import { FaDownload, FaBars, FaTimes } from "react-icons/fa";
-import "./Navbar.css";
 import { useState } from "react";
+import "./Navbar.css";
 import resume from "../../assets/Falguni_Ghotekar_Resume.pdf";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const closeMenu = () => setMenuOpen(false);
+
   return (
-    <>
-      <nav className="navbar">
-        <div className="logo">
-          <span className="bracket">&lt;</span>
-          <span className="initials">FG</span>
-          <span className="bracket">/&gt;</span>
-        </div>
+    <nav className="navbar">
+      {/* Logo */}
+      <div className="logo">
+        <span className="bracket">&lt;</span>
+        <span className="initials">FG</span>
+        <span className="bracket">/&gt;</span>
+      </div>
 
-        <ul className={menuOpen ? "nav-links active" : "nav-links"}>
-          <li>
-            <a href="#home" onClick={() => setMenuOpen(false)}>
-              Home
-            </a>
-          </li>
+      {/* Desktop Navigation */}
+      <ul className="nav-links">
+        <li>
+          <a href="#home">Home</a>
+        </li>
 
-          <li>
-            <a href="#about" onClick={() => setMenuOpen(false)}>
-              About
-            </a>
-          </li>
+        <li>
+          <a href="#about">About</a>
+        </li>
 
-          <li>
-            <a href="#skills" onClick={() => setMenuOpen(false)}>
-              Skills
-            </a>
-          </li>
+        <li>
+          <a href="#skills">Skills</a>
+        </li>
 
-          <li>
-            <a href="#projects" onClick={() => setMenuOpen(false)}>
-              Projects
-            </a>
-          </li>
+        <li>
+          <a href="#projects">Projects</a>
+        </li>
 
-          <li>
-            <a href="#certifications" onClick={() => setMenuOpen(false)}>
-              Certifications
-            </a>
-          </li>
+        <li>
+          <a href="#contact">Contact</a>
+        </li>
+      </ul>
 
-          <li>
-            <a href="#contact" onClick={() => setMenuOpen(false)}>
-              Contact
-            </a>
-          </li>
-        </ul>
+      {/* Desktop Resume */}
+      <a
+        href={resume}
+        className="resume-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <FaDownload />
+        Resume
+      </a>
 
-        <a
-          href={resume}
-          className="resume-btn"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <FaDownload />
-          Resume
+      {/* Mobile Menu Button */}
+      <button
+        className="menu-btn"
+        onClick={() => setMenuOpen(!menuOpen)}
+        aria-label="Toggle navigation"
+      >
+        {menuOpen ? <FaTimes /> : <FaBars />}
+      </button>
+
+      {/* Apple Style Mobile Menu */}
+      <div className={`mobile-menu ${menuOpen ? "open" : ""}`}>
+        <a href="#home" onClick={closeMenu}>
+          Home
         </a>
 
-        {/* Mobile Menu Button */}
-        <button className="menu-btn" onClick={() => setMenuOpen(!menuOpen)}>
-          {menuOpen ? <FaTimes /> : <FaBars />}
-        </button>
+        <a href="#about" onClick={closeMenu}>
+          About
+        </a>
 
-        {/* Fullscreen Overlay */}
-        <div className={menuOpen ? "mobile-menu open" : "mobile-menu"}>
-          <a href="#home" onClick={() => setMenuOpen(false)}>
-            Home
-          </a>
+        <a href="#skills" onClick={closeMenu}>
+          Skills
+        </a>
 
-          <a href="#about" onClick={() => setMenuOpen(false)}>
-            About
-          </a>
+        <a href="#projects" onClick={closeMenu}>
+          Projects
+        </a>
 
-          <a href="#skills" onClick={() => setMenuOpen(false)}>
-            Skills
-          </a>
+        <a href="#certifications" onClick={closeMenu}>
+          Certifications
+        </a>
 
-          <a href="#projects" onClick={() => setMenuOpen(false)}>
-            Projects
-          </a>
+        <a href="#contact" onClick={closeMenu}>
+          Contact
+        </a>
 
-          <a href="#certifications" onClick={() => setMenuOpen(false)}>
-            Certifications
-          </a>
+        {/* Bottom Branding */}
+        <div className="mobile-footer">
+          <div className="mobile-logo">
+            <span className="bracket">&lt;</span>
+            <span className="initials">FG</span>
+            <span className="bracket">/&gt;</span>
+          </div>
 
-          <a href="#contact" onClick={() => setMenuOpen(false)}>
-            Contact
-          </a>
-
-          <a
-            href={resume}
-            className="mobile-resume"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => setMenuOpen(false)}
-          >
-            <FaDownload />
-            Resume
-          </a>
+          <p>Frontend Developer</p>
         </div>
-      </nav>
-    </>
+      </div>
+    </nav>
   );
 }
 

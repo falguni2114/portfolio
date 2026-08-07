@@ -1,7 +1,12 @@
+/* ===========================
+   Logo
+=========================== */
+
 .logo {
   font-family: "Space Grotesk", sans-serif;
   font-size: 2rem;
   font-weight: 700;
+  cursor: pointer;
 }
 
 .initials {
@@ -47,11 +52,12 @@ a {
 }
 
 .nav-links a {
-  color: #e5e7eb;
-  font-family: "Space Grotesk", sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 1rem;
   font-weight: 500;
-  transition: 0.3s;
+  color: #e5e7eb;
+
+  transition: 0.3s ease;
 }
 
 .nav-links a:hover {
@@ -68,112 +74,147 @@ a {
   justify-content: center;
   gap: 0.5rem;
 
-  padding: 0.65rem 1.5rem;
+  padding: 0.7rem 1.6rem;
 
-  border-radius: 8px;
+  border-radius: 10px;
 
   background: #2563eb;
   color: white;
 
-  transition: 0.3s;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+
+  transition: 0.3s ease;
 }
 
 .resume-btn:hover {
   background: #1d4ed8;
+  transform: translateY(-2px);
 }
 
 /* ===========================
-   Hamburger
+   Menu Button
 =========================== */
 
 .menu-btn {
   display: none;
 
-  background: transparent;
+  width: 48px;
+  height: 48px;
+
+  justify-content: center;
+  align-items: center;
+
   border: none;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.06);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 
   color: white;
 
-  font-size: 1.8rem;
+  font-size: 1.3rem;
 
   cursor: pointer;
 
-  z-index: 1100;
+  transition: 0.3s ease;
+
+  z-index: 1200;
+}
+
+.menu-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: scale(1.08);
 }
 
 /* ===========================
-   Mobile Overlay
+   Apple Style Mobile Menu
 =========================== */
 
 .mobile-menu {
   position: fixed;
-
   inset: 0;
 
-  background: rgba(11, 15, 25, 0.95);
-
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-
   display: flex;
-
   flex-direction: column;
-
   justify-content: center;
-
   align-items: center;
 
-  gap: 2rem;
+  gap: 2.3rem;
+
+  background: rgba(11, 15, 25, 0.72);
+
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
 
   opacity: 0;
-
   visibility: hidden;
 
-  transform: translateY(-30px);
+  transition:
+    opacity 0.35s ease,
+    visibility 0.35s ease;
 
-  transition: 0.4s ease;
-
-  z-index: 1050;
+  z-index: 1100;
 }
 
 .mobile-menu.open {
   opacity: 1;
-
   visibility: visible;
-
-  transform: translateY(0);
 }
 
-.mobile-menu a {
-  color: white;
+/* ===========================
+   Mobile Links
+=========================== */
 
-  font-size: 2rem;
+.mobile-menu a {
+  font-family: "Inter", sans-serif;
+
+  font-size: clamp(2rem, 5vw, 3rem);
 
   font-weight: 600;
 
-  transition: 0.3s;
+  letter-spacing: -0.03em;
+
+  color: #f3f4f6;
+
+  transition: 0.3s ease;
 }
 
 .mobile-menu a:hover {
   color: #60a5fa;
-
-  transform: translateY(-5px);
+  transform: translateX(8px);
 }
 
-.mobile-resume {
-  margin-top: 1rem;
+/* ===========================
+   Bottom Branding
+=========================== */
 
-  display: flex;
+.mobile-footer {
+  margin-top: 4rem;
 
-  align-items: center;
+  text-align: center;
 
-  gap: 0.6rem;
+  opacity: 0.8;
+}
 
-  background: #2563eb;
+.mobile-logo {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
 
-  padding: 0.8rem 1.8rem;
+  margin-bottom: 0.5rem;
+}
 
-  border-radius: 10px;
+.mobile-footer p {
+  font-family: "Inter", sans-serif;
+
+  color: #9ca3af;
+
+  font-size: 0.95rem;
+
+  letter-spacing: 0.08em;
 }
 
 /* ===========================
@@ -185,16 +226,13 @@ a {
     padding: 1rem 2rem;
   }
 
-  .nav-links {
-    display: none;
-  }
-
+  .nav-links,
   .resume-btn {
     display: none;
   }
 
   .menu-btn {
-    display: block;
+    display: flex;
   }
 }
 
@@ -211,7 +249,19 @@ a {
     font-size: 1.6rem;
   }
 
+  .mobile-menu {
+    gap: 1.8rem;
+  }
+
   .mobile-menu a {
+    font-size: 1.8rem;
+  }
+
+  .mobile-logo {
     font-size: 1.6rem;
+  }
+
+  .mobile-footer p {
+    font-size: 0.85rem;
   }
 }
